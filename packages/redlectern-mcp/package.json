@@ -1,0 +1,40 @@
+{
+  "name": "redlectern-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency stdio-to-Streamable-HTTP MCP bridge for the RedLectern free online library (https://redlectern.com/mcp).",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "redlectern-mcp": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "redlectern",
+    "books",
+    "ebooks",
+    "audiobooks",
+    "digital-library"
+  ],
+  "homepage": "https://redlectern.com/for-assistants",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/writtenonwater99/redlectern-public.git",
+    "directory": "packages/redlectern-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/writtenonwater99/redlectern-public/issues"
+  },
+  "scripts": {
+    "start": "node ./bin/cli.mjs"
+  }
+}

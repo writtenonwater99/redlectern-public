@@ -1,0 +1,49 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.redlectern/library",
+  "title": "RedLectern",
+  "description": "Free online library MCP server: search books, read chapters, cite passages, quotes, and audiobooks.",
+  "version": "1.0.0",
+  "websiteUrl": "https://redlectern.com/for-assistants",
+  "icons": [
+    {
+      "src": "https://redlectern.com/favicon-32.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "32x32"
+      ]
+    },
+    {
+      "src": "https://redlectern.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/writtenonwater99/redlectern-public",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://redlectern.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "authentication": "none",
+      "readOnly": true,
+      "documentationUrl": "https://redlectern.com/for-assistants",
+      "tools": [
+        "search_books",
+        "get_book",
+        "get_chapter_text",
+        "find_passage",
+        "search_quotes",
+        "find_audiobook"
+      ]
+    }
+  }
+}
