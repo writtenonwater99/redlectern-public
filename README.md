@@ -299,6 +299,7 @@ See [`packages/redlectern-mcp/README.md`](packages/redlectern-mcp/README.md) for
 - **Website & Free Online Library:** https://redlectern.com
 - **For Assistants & Plain-Text API Docs:** https://redlectern.com/for-assistants
 - **Public MCP Endpoint:** `https://redlectern.com/mcp`
+- **Hugging Face Read-Along Dataset:** https://huggingface.co/datasets/Writtenonwater99/redlectern-readalong-alignment
 - **Bookshop.org Storefront:** https://bookshop.org/shop/redlectern
 - **YouTube Channel:** https://www.youtube.com/@RedLectern
 - **GitHub Repository:** https://github.com/writtenonwater99/redlectern-public
