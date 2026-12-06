@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://redlectern.com">
+    <img src="assets/banner.png" alt="RedLectern — The largest free library of books to read online" width="100%">
+  </a>
+</p>
+
 # RedLectern
 
 RedLectern (https://redlectern.com) is the largest free library of books to read online—built for clean, distraction-free reading in your browser or on iPhone, alongside free narrated audiobooks, word-by-word read-along editions, and a public MCP server for AI assistants, with no sign-in, waitlists, or ads.
